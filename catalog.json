@@ -344,6 +344,30 @@
       "description": "A list of 30 post ideas for founders building a personal brand, such as your origin story, first client, most expensive lesson, and who you will not work with, each with an example opening line to adapt.",
       "category": "gtm",
       "format": "Template"
+    },
+    {
+      "id": "subreddits-by-founder-job",
+      "title": "Subreddits for SaaS founders, sorted by the job you need done",
+      "url": "https://x.com/abid_chidi/status/2125952398892134604",
+      "description": "A map of subreddits for validating, building, launching, running and growing a SaaS, with each one's promotion rules, a reminder that buyers live in their own industry subs, and three rules for avoiding bans: disclose that you built it, write it yourself, and read each sub's rules first.",
+      "category": "gtm",
+      "format": "Reference"
+    },
+    {
+      "id": "programmatic-outbound-plays",
+      "title": "Programmatic outbound: one email template per buying signal",
+      "url": "https://x.com/coldemailchris/status/2126545552191950852",
+      "description": "An outbound agency founder explains running cold email like programmatic pages: spot a buying situation visible from outside, such as an acquisition, a relevant hiring post, or a missing website feature, write one template for it, and rerun it on matching accounts every 30 to 60 days.",
+      "category": "gtm",
+      "format": "Playbook"
+    },
+    {
+      "id": "show-value-before-setup-onboarding",
+      "title": "Three onboarding changes that show value before setup",
+      "url": "https://x.com/LauraLoumd/status/2126383269503701363",
+      "description": "A growth marketer's SaaS onboarding fixes: move the invite-your-team step to after the first win, pre-fill a sample project so the dashboard is never empty, and send one welcome email with one link instead of a feature tour.",
+      "category": "gtm",
+      "format": "Guide"
     }
   ]
 }
