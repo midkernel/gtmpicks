@@ -368,6 +368,30 @@
       "description": "A growth marketer's SaaS onboarding fixes: move the invite-your-team step to after the first win, pre-fill a sample project so the dashboard is never empty, and send one welcome email with one link instead of a feature tour.",
       "category": "gtm",
       "format": "Guide"
+    },
+    {
+      "id": "let-search-demand-pick-the-saas",
+      "title": "Let search demand decide which SaaS to build",
+      "url": "https://x.com/shubham_habib/status/2127294977063747706",
+      "description": "An SEO operator's research order for picking a product: mine keyword patterns like \"[software] alternative\" or \"without subscription\", look for accidental competitor rankings, compare Google and Bing, and cross-check Reddit and 1 to 3 star reviews. The author promotes his own SEO tool in it.",
+      "category": "search",
+      "format": "Playbook"
+    },
+    {
+      "id": "canva-style-programmatic-seo",
+      "title": "Canva's programmatic SEO pattern for SaaS pages",
+      "url": "https://x.com/aanyakumarii/status/2127614163522306109",
+      "description": "How Canva targets template and builder searches with separate intent pages, plus steps to copy it: group keywords by intent, reuse page patterns like \"[tool] for [profession]\", link each page straight into the product, and avoid mass-produced pages that break Google's spam policies.",
+      "category": "search",
+      "format": "Guide"
+    },
+    {
+      "id": "reverse-engineer-a-solo-founders-growth",
+      "title": "Seven checks to reverse-engineer a solo founder's growth engine",
+      "url": "https://x.com/April_Wangtong/status/2127616106852757849",
+      "description": "A checklist for studying a successful small product: verify revenue, read its low-star reviews, map pricing and paywall placement, inspect its sitemap and top pages, check traffic split and ad libraries, then keep the channel and fix the top complaints.",
+      "category": "gtm",
+      "format": "Checklist"
     }
   ]
 }
