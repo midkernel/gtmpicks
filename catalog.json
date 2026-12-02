@@ -392,6 +392,38 @@
       "description": "A checklist for studying a successful small product: verify revenue, read its low-star reviews, map pricing and paywall placement, inspect its sitemap and top pages, check traffic split and ad libraries, then keep the channel and fix the top complaints.",
       "category": "gtm",
       "format": "Checklist"
+    },
+    {
+      "id": "cold-email-signal-problem-proof",
+      "title": "Write cold emails around signal, problem and proof",
+      "url": "https://x.com/natolisnuggets/status/2128101446189007351",
+      "description": "A cold email structure that skips features and meeting asks: say why you picked this prospect, why the problem matters to them now, and how you solved it before, so replies test your problem hypothesis.",
+      "category": "gtm",
+      "format": "Tip"
+    },
+    {
+      "id": "handle-interested-cold-email-replies",
+      "title": "Answer \"tell me more\" replies without a calendar link",
+      "url": "https://x.com/bigshortermedia/status/2127099859572347367",
+      "description": "How to handle an interested cold email reply: answer the question in two or three lines the same day, send something built for their company they can review without a call, then offer two specific times.",
+      "category": "gtm",
+      "format": "Playbook"
+    },
+    {
+      "id": "give-every-creator-video-one-job",
+      "title": "Give every creator video one funnel job",
+      "url": "https://x.com/joshelizetxe/status/2127935530495004779",
+      "description": "A way to manage 30 or more UGC creators: group them by the customer problem they speak to, assign each video a top, middle or bottom funnel job, judge it only on that job, and move winners into partnership ads.",
+      "category": "gtm",
+      "format": "Playbook"
+    },
+    {
+      "id": "competitor-changes-as-buying-signals",
+      "title": "Use competitor product changes as outbound signals",
+      "url": "https://x.com/sudiptabiswas93/status/2128051551344423139",
+      "description": "An outbound play: track competitors' price increases, dropped features and unpopular changes, reach their customers who fit your ICP with a specific reason to switch, and lower the switching cost with a trial or migration help.",
+      "category": "gtm",
+      "format": "Playbook"
     }
   ]
 }
