@@ -424,6 +424,46 @@
       "description": "An outbound play: track competitors' price increases, dropped features and unpopular changes, reach their customers who fit your ICP with a specific reason to switch, and lower the switching cost with a trial or migration help.",
       "category": "gtm",
       "format": "Playbook"
+    },
+    {
+      "id": "separate-cold-email-domains",
+      "title": "Send cold email from separate lookalike domains",
+      "url": "https://x.com/ClaySumner04/status/2128300686471487941",
+      "description": "A setup checklist for protecting your main domain: buy two or three similar domains that redirect to your site, add SPF, DKIM and DMARC, warm them up for a few weeks, and keep daily volume per inbox modest.",
+      "category": "gtm",
+      "format": "Checklist"
+    },
+    {
+      "id": "weekend-sends-for-owner-run-businesses",
+      "title": "Test weekend cold email to owner-run businesses",
+      "url": "https://x.com/dimitarangg/status/2128469298305696184",
+      "description": "Split owner-run small businesses from corporate buyers, send the small business sequence all seven days with a short weekend-aware opener, keep corporate sends on weekdays, and compare reply rates before keeping it.",
+      "category": "gtm",
+      "format": "Playbook"
+    },
+    {
+      "id": "product-hunt-assets-by-visibility",
+      "title": "Prioritize Product Hunt assets by who sees them",
+      "url": "https://x.com/aydinsaas/status/2128186983851638943",
+      "description": "A short ranking of launch assets by how many visitors see them, from tagline and first gallery image down to the launch video, with the advice to write the tagline and first image before touching the site.",
+      "category": "gtm",
+      "format": "Tip"
+    },
+    {
+      "id": "small-account-launch-report",
+      "title": "Launch results from a 32-follower Product Hunt launch",
+      "url": "https://x.com/tactoapp/status/2128412357948838061",
+      "description": "A founder shares 24-hour numbers from Product Hunt, Peerlist Launchpad and an X post for a non-featured launch, and concludes small accounts should treat Product Hunt as a backlink and use launch day to collect positioning critiques.",
+      "category": "gtm",
+      "format": "Case study"
+    },
+    {
+      "id": "one-project-five-content-pieces",
+      "title": "Turn one finished project into five content pieces",
+      "url": "https://x.com/Carm_mode/status/2127991292801974466",
+      "description": "Write a short project record with evidence and publishing permissions, then prompt an AI to draft a problem post, checklist, process breakdown, common-mistake post and case study without inventing results.",
+      "category": "gtm",
+      "format": "Prompt"
     }
   ]
 }
