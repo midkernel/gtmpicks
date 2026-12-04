@@ -464,6 +464,22 @@
       "description": "Write a short project record with evidence and publishing permissions, then prompt an AI to draft a problem post, checklist, process breakdown, common-mistake post and case study without inventing results.",
       "category": "gtm",
       "format": "Prompt"
+    },
+    {
+      "id": "five-buyer-questions-per-product-page",
+      "title": "Answer five buyer questions on every product page",
+      "url": "https://x.com/ecomtryggvi/status/2128122610605068536",
+      "description": "Rebuild product and feature pages around one ideal customer: who it is for, their problem in their own words, how they use it step by step, proof from that customer type, and who it is not for, with before and after examples for ecommerce and SaaS.",
+      "category": "search",
+      "format": "Playbook"
+    },
+    {
+      "id": "personal-cold-email-vs-templates-test",
+      "title": "Personal cold email vs templates, one founder's test",
+      "url": "https://x.com/Wallage/status/2128451780337897910",
+      "description": "A founder reports about 1,300 one-to-one personal cold emails got 7 replies and 0 calls, while 8,500 template emails got 35 replies and 9 conversations, and notes the personal emails named a fact about the shop but no problem.",
+      "category": "gtm",
+      "format": "Case study"
     }
   ]
 }
