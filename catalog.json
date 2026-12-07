@@ -504,6 +504,14 @@
       "description": "Qualify inbound async with three questions on trigger, urgency and sign-off, send a Loom on the buyer's exact use case instead of a generic demo, run calls as working sessions, and map technical objections to integration, vendor, lock-in and compliance risk.",
       "category": "gtm",
       "format": "Guide"
+    },
+    {
+      "id": "openaeo-ai-search-audit-skill",
+      "title": "OpenAEO, a free agent skill for AI search audits",
+      "url": "https://x.com/spreadjam/status/2127504549909078019",
+      "description": "Jam's free, MIT-licensed Claude Code skill audits how AI recommends your product: it builds buyer questions, scores mentions, citations and recommendations against competitors, checks what AI gets wrong about you, and ends with a ranked fix list. The repo has a method and templates, and Jam promotes its paid product.",
+      "category": "agents",
+      "format": "Skill"
     }
   ]
 }
