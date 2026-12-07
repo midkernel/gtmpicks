@@ -480,6 +480,30 @@
       "description": "A founder reports about 1,300 one-to-one personal cold emails got 7 replies and 0 calls, while 8,500 template emails got 35 replies and 9 conversations, and notes the personal emails named a fact about the shop but no problem.",
       "category": "gtm",
       "format": "Case study"
+    },
+    {
+      "id": "track-ai-answer-referrals-as-a-channel",
+      "title": "Track and win AI answer referrals as their own channel",
+      "url": "https://x.com/ajahids/status/2129896605092372581",
+      "description": "Split ChatGPT, Perplexity and Copilot traffic by referrer through to purchase, run 5 to 10 buyer questions through ChatGPT, build one page for the question you already win, and check which sources Google AI Overviews cite. The founder flags 39 sessions as a small sample.",
+      "category": "search",
+      "format": "Playbook"
+    },
+    {
+      "id": "three-launch-videos-distribution-teardown",
+      "title": "How three tech launch videos were distributed",
+      "url": "https://x.com/liadmoravkin/status/2129276298623074681",
+      "description": "A teardown of three launch videos with 28.1M combined views in 79 hours, covering video structure, who posted in the launch hour, press, paid partnership labels on quote posts, and the clips and founder replies on days two and three.",
+      "category": "gtm",
+      "format": "Teardown"
+    },
+    {
+      "id": "founder-led-sales-for-technical-products",
+      "title": "Founder-led sales for technical products",
+      "url": "https://x.com/vexor4i/status/2129212949931630992",
+      "description": "Qualify inbound async with three questions on trigger, urgency and sign-off, send a Loom on the buyer's exact use case instead of a generic demo, run calls as working sessions, and map technical objections to integration, vendor, lock-in and compliance risk.",
+      "category": "gtm",
+      "format": "Guide"
     }
   ]
 }
