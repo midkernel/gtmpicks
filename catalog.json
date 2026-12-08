@@ -520,6 +520,38 @@
       "description": "A playbook for local businesses, with Grok prompts: see which businesses AI recommends for local searches and which sources it cites, get listed on those sites, fix inconsistent business details, ask for reviews that describe the job, publish pages and job case studies, check robots.txt, and track 30 searches weekly.",
       "category": "search",
       "format": "Playbook"
+    },
+    {
+      "id": "launch-attribution-and-lifecycle-playbook",
+      "title": "Source tagging and lifecycle emails for a product launch",
+      "url": "https://x.com/marcuslayerx/status/2129965073624125697",
+      "description": "A launch playbook from the vibesdotfun GTM lead: tag every signup by source and ask how they heard about you, run two-sided referrals with share cards, back the creators who drive signups, then email users who open but don't act, go quiet, or stay away 7 days.",
+      "category": "gtm",
+      "format": "Playbook"
+    },
+    {
+      "id": "glean-gtm-strategy-teardown",
+      "title": "How Glean changed its go-to-market on the way to $300M ARR",
+      "url": "https://x.com/Faizsayyad_21/status/2129621900712423572",
+      "description": "A teardown of Glean's go-to-market: repositioning from assistant to enterprise search, years of design partners before the first salesperson, demos on the buyer's own data, selling through AWS and Google Cloud marketplaces, and serving company context to AI agents.",
+      "category": "gtm",
+      "format": "Teardown"
+    },
+    {
+      "id": "fix-free-plan-conversion-before-acquisition",
+      "title": "Fix free plan conversion before buying more traffic",
+      "url": "https://x.com/aka_govind/status/2128826023030472876",
+      "description": "A SaaS founder's notes on doubling paying customers in two months without ads: tighten free plan limits, show upgrade prompts at usage limits, focus on users who already earn, give people weeks to convert, and automate emails for stalled onboarding, limits, inactivity and cancellations.",
+      "category": "gtm",
+      "format": "Guide"
+    },
+    {
+      "id": "postiz-open-source-growth-timeline",
+      "title": "Postiz growth timeline, from open source repost to $6M ARR",
+      "url": "https://x.com/zoost03/status/2129757465529192502",
+      "description": "A dated timeline of how Postiz grew: reposting to the self-hosted subreddit as an open-source Buffer alternative, shipping what commenters asked for, relaunching each feature across communities, a Product Hunt day, an n8n node, an agent skill and CLI, and a slow affiliate program that took off.",
+      "category": "gtm",
+      "format": "Teardown"
     }
   ]
 }
