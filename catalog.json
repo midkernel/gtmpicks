@@ -512,6 +512,14 @@
       "description": "Jam's free, MIT-licensed Claude Code skill audits how AI recommends your product: it builds buyer questions, scores mentions, citations and recommendations against competitors, checks what AI gets wrong about you, and ends with a ranked fix list. The repo has a method and templates, and Jam promotes its paid product.",
       "category": "agents",
       "format": "Skill"
+    },
+    {
+      "id": "local-business-ai-recommendation-playbook",
+      "title": "Eight-step AI search playbook for local businesses",
+      "url": "https://x.com/bloggersarvesh/status/2129931685521232328",
+      "description": "A playbook for local businesses, with Grok prompts: see which businesses AI recommends for local searches and which sources it cites, get listed on those sites, fix inconsistent business details, ask for reviews that describe the job, publish pages and job case studies, check robots.txt, and track 30 searches weekly.",
+      "category": "search",
+      "format": "Playbook"
     }
   ]
 }
