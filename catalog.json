@@ -592,6 +592,14 @@
       "description": "Notes from 17 sessions where Jason Cohen reviews real SaaS businesses with their founders, covering lessons like checking whether churn puts a ceiling on growth before chasing leads, and letting your happiest customers show you who to sell to.",
       "category": "gtm",
       "format": "Notes"
+    },
+    {
+      "id": "list-saas-on-zapier-via-mcp",
+      "title": "Get your SaaS listed on Zapier through its MCP server",
+      "url": "https://x.com/tarasshyn/status/2109628678682431507",
+      "description": "Steps to get a dedicated integration page on Zapier: have a working MCP server for your SaaS, create a Zapier account (the author says the free trial should be enough), build an integration using the MCP server, test and verify each tool call, then submit it for Zapier's review.",
+      "category": "gtm",
+      "format": "Guide"
     }
   ]
 }
