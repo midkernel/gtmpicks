@@ -552,6 +552,46 @@
       "description": "A dated timeline of how Postiz grew: reposting to the self-hosted subreddit as an open-source Buffer alternative, shipping what commenters asked for, relaunching each feature across communities, a Product Hunt day, an n8n node, an agent skill and CLI, and a slow affiliate program that took off.",
       "category": "gtm",
       "format": "Teardown"
+    },
+    {
+      "id": "b2b-saas-growth-channels-ranked",
+      "title": "Every B2B SaaS growth channel, ranked S to D",
+      "url": "https://x.com/devevangelist/status/2129766244203274609",
+      "description": "A media buyer with 20 years of experience ranks 30 B2B SaaS growth channels from S to D tier, with how to start on each and where each one fails. Meta stays S tier, LinkedIn ads land at C, and ads inside coding agents are not buyable yet.",
+      "category": "gtm",
+      "format": "Guide"
+    },
+    {
+      "id": "free-tool-to-paid-checkout",
+      "title": "Connect one free tool to a paid checkout",
+      "url": "https://x.com/nuruk_log/status/2130660783487062419",
+      "description": "A step by step guide to building one simple free tool that gives a result in under 3 minutes, collecting the email of everyone who uses it, and leading them to a low priced paid product, with SiteGPT and Supademo as examples.",
+      "category": "gtm",
+      "format": "Guide"
+    },
+    {
+      "id": "linkedin-hook-templates",
+      "title": "10 LinkedIn hook patterns with templates",
+      "url": "https://x.com/paolo_scales/status/2130313876247900520",
+      "description": "Ten LinkedIn post hook patterns from a founder who runs LinkedIn content for clients, each with a fill-in template and a worked example, such as the authority number, the ultra-specific result, the borrowed name and the broken frame.",
+      "category": "gtm",
+      "format": "Template"
+    },
+    {
+      "id": "find-new-reasons-to-buy-for-ads",
+      "title": "Six places to find new reasons to buy for your ads",
+      "url": "https://x.com/seanscogin/status/2129659530342523383",
+      "description": "A DTC operator explains why top ads often repeat one reason to buy, then lists six places to find new angles: reviews, ad comments, customer surveys, customer calls, sending product to people who said no, and mapping competitors' arguments.",
+      "category": "gtm",
+      "format": "Guide"
+    },
+    {
+      "id": "smart-bear-live-founder-lessons",
+      "title": "Lessons from 17 Smart Bear Live founder sessions",
+      "url": "https://x.com/malith_dev/status/2129898301147299884",
+      "description": "Notes from 17 sessions where Jason Cohen reviews real SaaS businesses with their founders, covering lessons like checking whether churn puts a ceiling on growth before chasing leads, and letting your happiest customers show you who to sell to.",
+      "category": "gtm",
+      "format": "Notes"
     }
   ]
 }
