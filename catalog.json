@@ -600,6 +600,30 @@
       "description": "Steps to get a dedicated integration page on Zapier: have a working MCP server for your SaaS, create a Zapier account (the author says the free trial should be enough), build an integration using the MCP server, test and verify each tool call, then submit it for Zapier's review.",
       "category": "gtm",
       "format": "Guide"
+    },
+    {
+      "id": "outbound-reply-data-1m-messages",
+      "title": "What 1m+ outbound messages say about booking B2B meetings",
+      "url": "https://x.com/fin465/status/2130487110947742062",
+      "description": "Findings from an outbound platform's data on 1m+ messages across 10,000+ businesses: writing quality and send time barely moved replies, individual contributors replied about 4x more than VPs, info@ addresses beat named emails, and asking for a call booked about 3x the meetings of a lead magnet.",
+      "category": "gtm",
+      "format": "Data"
+    },
+    {
+      "id": "x-launches-directory",
+      "title": "X Launches Directory of 77,000+ startup launches",
+      "url": "https://x.com/mindcase_co/status/2129938983777898803",
+      "description": "A free, searchable directory of 77,000+ startup launches and 47,000+ launch videos on X, with views, likes, bookmarks, hooks, scripts and video styles, for finding launches like yours and studying what worked before planning your own.",
+      "category": "gtm",
+      "format": "Directory"
+    },
+    {
+      "id": "new-domain-to-rankings-playbook",
+      "title": "Take a new domain from zero to rankings and first customers",
+      "url": "https://x.com/talhasyed986/status/2130669150414725606",
+      "description": "A checklist for a brand new domain: technical SEO setup with Search Console, Bing Webmaster Tools and IndexNow, what to watch in the first eight weeks, five launch pages, and where to share it, starting with Reddit threads that already rank in Google.",
+      "category": "search",
+      "format": "Checklist"
     }
   ]
 }
