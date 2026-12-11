@@ -624,6 +624,38 @@
       "description": "A checklist for a brand new domain: technical SEO setup with Search Console, Bing Webmaster Tools and IndexNow, what to watch in the first eight weeks, five launch pages, and where to share it, starting with Reddit threads that already rank in Google.",
       "category": "search",
       "format": "Checklist"
+    },
+    {
+      "id": "collect-circle-back-next-quarter-leads",
+      "title": "Turn \"circle back next quarter\" replies into January pipeline",
+      "url": "https://x.com/Openrleads/status/2131235188625621029",
+      "description": "A one-afternoon routine: search six months of inbox and DMs for deferrals like \"next quarter\" or \"after the holidays\", note each reason in their words, find one change on their side, and reply in the old thread asking for a specific week.",
+      "category": "gtm",
+      "format": "Playbook"
+    },
+    {
+      "id": "daily-warmup-spam-rate-check",
+      "title": "A 5-minute daily check that keeps cold email out of spam",
+      "url": "https://x.com/foundingtm/status/2130618027863363752",
+      "description": "A cold email build log arguing you should check each mailbox's share of warmup emails landing in spam every day and rest any mailbox over 10%, alongside daily blocklist and bounce checks. The author reports 13,238 sends at 0.29% bounces.",
+      "category": "gtm",
+      "format": "Guide"
+    },
+    {
+      "id": "first-10k-app-users-without-ads",
+      "title": "Get the first 10,000 app users without an ad budget",
+      "url": "https://x.com/Cedric_Roberge/status/2130459438603706552",
+      "description": "Five steps from a founder who took his first app to 200,000 downloads: plan distribution before building, build a waitlist from Reddit conversations, give early users a founding price, pay creators a cut of sales, and reuse video formats that convert.",
+      "category": "gtm",
+      "format": "Playbook"
+    },
+    {
+      "id": "six-agent-outbound-system",
+      "title": "A six-agent outbound system with human approval",
+      "url": "https://x.com/demiladeogtm/status/2130926765346337256",
+      "description": "How one builder splits outbound across six agents (lead extraction, signal research and scoring, message writing, tracking, daily scheduling, and post engagement), with clean CRM data first, one job per agent, and a human approving anything a buyer reads.",
+      "category": "agents",
+      "format": "Reference"
     }
   ]
 }
