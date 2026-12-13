@@ -656,6 +656,14 @@
       "description": "How one builder splits outbound across six agents (lead extraction, signal research and scoring, message writing, tracking, daily scheduling, and post engagement), with clean CRM data first, one job per agent, and a human approving anything a buyer reads.",
       "category": "agents",
       "format": "Reference"
+    },
+    {
+      "id": "lead-scorer-editorial-calendar",
+      "title": "Plan and schedule LinkedIn content with Lead Scorer",
+      "url": "https://github.com/nymphar-ai/lead-scorer-plugin/tree/main/plugins/lead-scorer-outreach/skills/editorial-calendar",
+      "description": "Use an OAuth-connected agent to review your LinkedIn calendar, arrange approved posts around your publishing cadence, and confirm the final schedule before it is sent to LinkedIn.",
+      "category": "agents",
+      "format": "Skill"
     }
   ]
 }
