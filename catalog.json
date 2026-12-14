@@ -656,6 +656,38 @@
       "description": "How one builder splits outbound across six agents (lead extraction, signal research and scoring, message writing, tracking, daily scheduling, and post engagement), with clean CRM data first, one job per agent, and a human approving anything a buyer reads.",
       "category": "agents",
       "format": "Reference"
+    },
+    {
+      "id": "seofomo-optimized-pages-examples",
+      "title": "Annotated page examples for SEO and AI search",
+      "url": "https://x.com/aleyda/status/2132216641438253330",
+      "description": "A free interactive set of 24 example pages across ecommerce, SaaS and publisher sites, with 281 annotated elements showing what to optimize, whether it matters for SEO, AI search or agents, how to validate it, and a checklist you can copy.",
+      "category": "search",
+      "format": "Reference"
+    },
+    {
+      "id": "first-1000-software-sales-playbook",
+      "title": "Get to the first $1,000 in software sales without ads",
+      "url": "https://x.com/shreysampat/status/2131814459631194605",
+      "description": "A step by step plan that works the price math backwards, finds buyer language through Reddit and competitor searches, scores channels on intent and promotion rules, builds three demo assets, and tracks first useful action and checkouts with UTMs.",
+      "category": "gtm",
+      "format": "Playbook"
+    },
+    {
+      "id": "cold-outreach-numbers-by-niche",
+      "title": "What 1,262 cold messages showed by niche and channel",
+      "url": "https://x.com/ohdanskyi/status/2132362545579409419",
+      "description": "One founder's reply and interest rates across accounting firms, clinics and paid communities, plus email versus LinkedIn, with the takeaway that the niche that replies most is not the one that buys and that reaching the owner matters.",
+      "category": "gtm",
+      "format": "Reference"
+    },
+    {
+      "id": "free-demo-to-paid-client",
+      "title": "Turn a free two-hour demo into a paying client",
+      "url": "https://x.com/boilerplatedev/status/2132433819621814612",
+      "description": "A developer's worked example: meet a business owner at a local event, build a small free tool for a real problem, then grow it into $2,000 of paid modules and a monthly retainer, compared with the lower odds of 200+ cold emails.",
+      "category": "gtm",
+      "format": "Case study"
     }
   ]
 }
