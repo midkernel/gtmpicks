@@ -704,6 +704,38 @@
       "description": "A solo founder's short list: expect SEO to take 6 to 7 months, only spend on ads you can afford to lose, post daily, price low and raise with demand, and try every channel before reworking the product.",
       "category": "gtm",
       "format": "Reference"
+    },
+    {
+      "id": "rebuild-clay-gtm-in-claude-code",
+      "title": "Rebuild the core Clay GTM workflow in Claude Code",
+      "url": "https://x.com/MonidHQ/status/2132895565717622944",
+      "description": "A four step guide with prompts and open-source Claude skills: draft your ICP from your own codebase, run waterfall email enrichment, read Reddit, YouTube and TikTok for buying signals, then rank a small CRM and draft openers. Written by Monid and uses its connector.",
+      "category": "agents",
+      "format": "Playbook"
+    },
+    {
+      "id": "yc-founder-x-posting-data",
+      "title": "What 30 days of X data on 1,098 YC companies shows",
+      "url": "https://x.com/Jackhaldorsson/status/2132797596620009596",
+      "description": "A breakdown of YC company posting on X: founder accounts drew 91% of views versus 9% for brand accounts, views per post rose with posting frequency, and launch videos were 4% of posts but 29% of views.",
+      "category": "gtm",
+      "format": "Reference"
+    },
+    {
+      "id": "first-10-customers-dm-order",
+      "title": "The order to message people for your first 10 customers",
+      "url": "https://x.com/slava_biliaieva/status/2132878854410973186",
+      "description": "A five step sequence for 1-on-1 launch outreach, from past clients and post commenters to founders with the problem, warm intros, and cold messages last, while logging which step each customer came from.",
+      "category": "gtm",
+      "format": "Playbook"
+    },
+    {
+      "id": "run-40-affiliate-sites-with-codex",
+      "title": "How one operator runs 40 affiliate sites with Codex",
+      "url": "https://x.com/MilaChervenkova/status/2132856916392939836",
+      "description": "A long-form walkthrough of running a portfolio of small affiliate sites solo: a Kanban swimlane per site, a Codex project per site that reads Search Console, Bing and audit reports, batched weekly SEO tasks, and reviewing proposed changes before they ship.",
+      "category": "search",
+      "format": "Case study"
     }
   ]
 }
