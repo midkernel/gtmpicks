@@ -736,6 +736,30 @@
       "description": "A long-form walkthrough of running a portfolio of small affiliate sites solo: a Kanban swimlane per site, a Codex project per site that reads Search Console, Bing and audit reports, batched weekly SEO tasks, and reviewing proposed changes before they ship.",
       "category": "search",
       "format": "Case study"
+    },
+    {
+      "id": "twenty-cold-email-lessons-at-volume",
+      "title": "20 cold email lessons from going 100 to 20,000+ meetings a year",
+      "url": "https://x.com/atishayhyperke/status/2133291186299240703",
+      "description": "A numbered list of cold email operating rules: prospects contacted per positive reply as the scoreboard, deliverability before copy, two emails per thread, 1,000 prospects per variant, offering two times instead of a calendar link, and calling positive replies within 5 minutes.",
+      "category": "gtm",
+      "format": "Reference"
+    },
+    {
+      "id": "launch-on-reddit-not-product-hunt",
+      "title": "Launch on Reddit instead of Product Hunt, in 7 steps",
+      "url": "https://x.com/avysotsky/status/2133193256121008609",
+      "description": "A seven step Reddit launch guide built from founder examples: pick subreddits where users work rather than where founders hang out, earn posting rights first, tell the story with real numbers, leave the link out, post in several subreddits, and count signups. Ends with a pitch for Subgrow.",
+      "category": "gtm",
+      "format": "Playbook"
+    },
+    {
+      "id": "cited-vs-named-in-ai-answers",
+      "title": "Cited is not named: a study of 773k AI answers",
+      "url": "https://x.com/illyism/status/2132772958083162421",
+      "description": "Research on 773,233 AI answers finding that 70.9% of cited brands are never named in the answer text, with a linked breakdown of fixes for getting mentioned, not just linked as a source.",
+      "category": "search",
+      "format": "Study"
     }
   ]
 }
