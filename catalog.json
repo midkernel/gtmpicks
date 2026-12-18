@@ -760,6 +760,38 @@
       "description": "Research on 773,233 AI answers finding that 70.9% of cited brands are never named in the answer text, with a linked breakdown of fixes for getting mentioned, not just linked as a source.",
       "category": "search",
       "format": "Study"
+    },
+    {
+      "id": "ahrefs-eight-chapter-aeo-guide",
+      "title": "Ahrefs's 8-chapter guide to Answer Engine Optimization",
+      "url": "https://x.com/thinking_slow/status/2133512291781947795",
+      "description": "Tim Soulo's overview of Ahrefs's free 8-chapter AEO guide covering how answer engines cite sources, tracking AI visibility and fan-out queries, picking prompt clusters, optimizing content and site crawlability, and fixing brand mistakes in AI answers.",
+      "category": "search",
+      "format": "Guide"
+    },
+    {
+      "id": "kylon-open-source-seo-agent-loop",
+      "title": "Open-source SEO and GEO agent skills for Claude Code and Codex",
+      "url": "https://x.com/kylon_ai/status/2133595115616911448",
+      "description": "Kylon's MIT-licensed GitHub repo of SEO skills, scripts, and automation templates for Claude Code or Codex, structured around a find, draft, publish, and watch loop. Shared in a thread that also promotes Kylon's paid product.",
+      "category": "agents",
+      "format": "Skill"
+    },
+    {
+      "id": "local-seo-ai-search-service-playbook",
+      "title": "Local business playbook for Google Maps and AI search",
+      "url": "https://x.com/indexsy/status/2133316499142218041",
+      "description": "A step-by-step local SEO and AI search plan for a two-location service business: match Google Business Profiles to the site, check for noindex tags, phase service-by-town pages, build reviews on GBP and Yelp, and turn call transcripts into page FAQs. Mentions a paid community for extra updates.",
+      "category": "search",
+      "format": "Playbook"
+    },
+    {
+      "id": "b2b-operator-compounding-gtm-checklist",
+      "title": "12 habits behind compounding B2B go-to-market engines",
+      "url": "https://x.com/lukethorburg/status/2133601740318486622",
+      "description": "A concise B2B operator checklist covering a trojan-horse entry offer, daily content built from recorded sales calls, two or three reusable lead magnets, always-on outbound, gated call qualification, scaling ads only after organic works, and tracking five core KPIs.",
+      "category": "gtm",
+      "format": "Checklist"
     }
   ]
 }
