@@ -792,6 +792,38 @@
       "description": "A concise B2B operator checklist covering a trojan-horse entry offer, daily content built from recorded sales calls, two or three reusable lead magnets, always-on outbound, gated call qualification, scaling ads only after organic works, and tracking five core KPIs.",
       "category": "gtm",
       "format": "Checklist"
+    },
+    {
+      "id": "openseo-party-skills-prompt",
+      "title": "11 open-source SEO and AEO agent skills with a 60-day strategist prompt",
+      "url": "https://x.com/openseo/status/2134025329098314007",
+      "description": "A copy-paste strategist prompt paired with 11 open-source SEO Party skills via OpenSEO MCP covering buyer keywords, competitor reverse-engineering, bottom-of-funnel pages, 1-star review mining, and free tool specs. Live AI-assistant audits require a paid OpenSEO plan or self-hosted keys.",
+      "category": "agents",
+      "format": "Skill"
+    },
+    {
+      "id": "vercel-chatgpt-signup-aeo-playbook",
+      "title": "Vercel's AEO playbook for growing ChatGPT signups",
+      "url": "https://x.com/mehrab_build/status/2133803336419910037",
+      "description": "A step-by-step breakdown of Vercel's AI search tactics: finding unanswered frontier topics, filtering Search Console for 8+ word queries with regex, publishing one-question FAQ pages with two-sentence lead answers, testing for uncopiable proof, and asking attribution at signup. Ends with an agency pitch.",
+      "category": "search",
+      "format": "Playbook"
+    },
+    {
+      "id": "claude-youtube-channel-skills-mcp",
+      "title": "Nine Claude Code skills and MCP servers for running a YouTube channel",
+      "url": "https://x.com/achxvi/status/2134619835648667909",
+      "description": "A curated set of nine open-source Claude skills and MCP servers for YouTube distribution: script and hook workflows, code-rendered explainer videos, Shorts and Reels editing, outlier research, channel SEO audits, upload automation, YouTube API control, and transcript pulls.",
+      "category": "agents",
+      "format": "Reference"
+    },
+    {
+      "id": "sixteen-growth-playbooks-to-study",
+      "title": "16 operator growth playbooks to study across pricing, AEO, and launches",
+      "url": "https://x.com/sahilypatel/status/2133559150240297226",
+      "description": "A curated reading list of 16 named operators and their signature playbooks spanning AI pricing, positioning, landing pages, lifecycle email, AEO, Clay GTM engineering, paid growth, UGC, influencer distribution, activation, word of mouth, and LinkedIn.",
+      "category": "gtm",
+      "format": "Reference"
     }
   ]
 }
