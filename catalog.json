@@ -824,6 +824,38 @@
       "description": "A curated reading list of 16 named operators and their signature playbooks spanning AI pricing, positioning, landing pages, lifecycle email, AEO, Clay GTM engineering, paid growth, UGC, influencer distribution, activation, word of mouth, and LinkedIn.",
       "category": "gtm",
       "format": "Reference"
+    },
+    {
+      "id": "twenty-agentic-marketing-prompts",
+      "title": "20 high-agency marketing prompts to run with frontier models",
+      "url": "https://x.com/boringmarketer/status/2131730563178397946",
+      "description": "Twenty end-to-end marketing prompts for AI agents covering homepage copy cuts, 390px mobile audits, 90-day sales-call mining, competitor pricing teardowns, 50-question AI search citation audits, interactive calculator builds, and Monday KPI loops.",
+      "category": "agents",
+      "format": "Prompt"
+    },
+    {
+      "id": "technical-seo-ai-search-study-list",
+      "title": "18 technical SEO and AI search fundamentals to study",
+      "url": "https://x.com/shubham_habib/status/2132903798058394071",
+      "description": "A concise 18-topic study syllabus for technical SEO and AI search spanning Google's 2024 Content Warehouse leak, antitrust trial docs, BM25 and vector retrieval, query fan-out, server log analysis, RAG citation retrieval, Search Console data, and agent automation.",
+      "category": "search",
+      "format": "Reference"
+    },
+    {
+      "id": "ai-visibility-checklist-three-search-engines",
+      "title": "10-step AI search visibility checklist across Google, Bing, and Brave",
+      "url": "https://x.com/MilaChervenkova/status/2131746297161842706",
+      "description": "A 10-point AEO checklist mapping AI answers back to Google, Bing, and Brave: submit to Search Console and Bing Webmaster Tools, enable IndexNow, allow OAI-SearchBot and Claude-SearchBot, and structure buyer-question H2s with concise opening answers and comparison tables.",
+      "category": "search",
+      "format": "Checklist"
+    },
+    {
+      "id": "gtm-tech-categories-q4-2026",
+      "title": "62 GTM tools mapped across 25 stack categories",
+      "url": "https://x.com/fivosaresti/status/2132830607130415537",
+      "description": "A Q4 2026 reference map of 62 go-to-market tools organized into 25 categories from company databases, contact enrichment, buying signals, and visitor ID through lead routing, sequencers, ABM orchestration, SEO/AI search, GTM intelligence, and agentic workflows.",
+      "category": "gtm",
+      "format": "Directory"
     }
   ]
 }
