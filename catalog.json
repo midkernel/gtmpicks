@@ -856,6 +856,38 @@
       "description": "A Q4 2026 reference map of 62 go-to-market tools organized into 25 categories from company databases, contact enrichment, buying signals, and visitor ID through lead routing, sequencers, ABM orchestration, SEO/AI search, GTM intelligence, and agentic workflows.",
       "category": "gtm",
       "format": "Directory"
+    },
+    {
+      "id": "seo-aeo-geo-website-launch-checklist",
+      "title": "92-point SEO, AEO, and GEO website launch checklist",
+      "url": "https://x.com/ATechAjay/status/2134553714601955356",
+      "description": "A 92-item developer launch checklist covering technical, on-page, and off-page SEO alongside Answer Engine Optimization and Generative Engine Optimization checks for product pages, schema markup, and AI citation readiness.",
+      "category": "search",
+      "format": "Checklist"
+    },
+    {
+      "id": "apollo-claude-outbound-gtm-stack",
+      "title": "5-step Apollo and Claude outbound GTM workflow on a $150/month stack",
+      "url": "https://x.com/DamienWayne/status/2135118301202461123",
+      "description": "A bootstrapped outbound playbook replacing expensive enrichment waterfalls with signal-filtered Apollo lists, agent-built Python scrapers, Haiku lead scoring to cut the bottom 60%, constrained Sonnet email prompts, and a Friday reply review loop.",
+      "category": "agents",
+      "format": "Playbook"
+    },
+    {
+      "id": "data-driven-landing-page-rebuild-playbook",
+      "title": "Data-driven landing page rebuild playbook and conversion checklist",
+      "url": "https://x.com/karbonx6/status/2134823838277869880",
+      "description": "A solo founder walkthrough of rebuilding a landing page from 1,348 visitors, 107 signups, and 3 paid conversions by mapping the baseline funnel, collecting real user feedback, turning each finding into one page decision, and measuring results.",
+      "category": "gtm",
+      "format": "Playbook"
+    },
+    {
+      "id": "agent-code-video-production-repos",
+      "title": "8 GitHub repos for code-driven product and marketing videos with AI agents",
+      "url": "https://x.com/oliviscusAI/status/2135311144739078373",
+      "description": "A curated directory of eight GitHub repositories, including CineCode, Video Shotcraft, Marketing Videos, and Video Motion Craft, that let Claude Code and Codex script, animate, edit, and render product ads and motion graphics with Remotion, Three.js, and FFmpeg.",
+      "category": "agents",
+      "format": "Directory"
     }
   ]
 }
