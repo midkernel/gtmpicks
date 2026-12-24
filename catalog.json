@@ -888,6 +888,38 @@
       "description": "A curated directory of eight GitHub repositories, including CineCode, Video Shotcraft, Marketing Videos, and Video Motion Craft, that let Claude Code and Codex script, animate, edit, and render product ads and motion graphics with Remotion, Three.js, and FFmpeg.",
       "category": "agents",
       "format": "Directory"
+    },
+    {
+      "id": "cold-email-2027-exploits-skills",
+      "title": "14 cold email exploits for 2027 with downloadable agent skills",
+      "url": "https://x.com/ENowoslawski/status/2135088608755261616",
+      "description": "An operator breakdown of 14 cold email tactics with a companion GitHub skill repo covering subdomain rotation to cut root-domain costs by 80%, free warmup pools, Google Maps and Exa.ai scraping, AI catch-all email recovery, custom Claygent buying signals, and agentic reply handling.",
+      "category": "gtm",
+      "format": "Playbook"
+    },
+    {
+      "id": "posthog-ai-superapp-distribution-playbook",
+      "title": "PostHog playbook for surviving AI superapp distribution",
+      "url": "https://x.com/posthog/status/2135089311968362797",
+      "description": "PostHog's distribution guide for getting software picked inside Claude, ChatGPT, and Cursor using an availability, affordability, and acceptability framework: claiming MCP directories, shrinking tool footprints, offering no-account agent trials, and earning placement in CLAUDE.md and AGENTS.md.",
+      "category": "gtm",
+      "format": "Article"
+    },
+    {
+      "id": "canada-federal-grants-outbound-workflow",
+      "title": "Canada federal grants CSV outbound prospecting workflow and agent prompt",
+      "url": "https://x.com/infrasuite/status/2136068627426075081",
+      "description": "A live buying-signal outbound workflow using Open Government Canada's Proactive Disclosure CSV of 6,782 organizations awarded 100k+ CAD grants in 2026, paired with a copy-paste AI agent filtering and domain-verification prompt plus outreach templates for B2B vendors.",
+      "category": "agents",
+      "format": "Playbook"
+    },
+    {
+      "id": "gtm-engineering-12-stage-roadmap",
+      "title": "12-stage GTM engineering roadmap with hands-on pipeline projects",
+      "url": "https://x.com/suraj_sharma14/status/2136076934618697801",
+      "description": "A 12-stage practical GTM engineering syllabus with a concrete build project for each stage: CRM-billing identity resolution, live buying-signal routers, 3-step enrichment waterfalls, agentic research outbound, speed-to-lead routing, product-led usage alerts, GEO/AEO audits, and MCP sales copilots.",
+      "category": "gtm",
+      "format": "Guide"
     }
   ]
 }
