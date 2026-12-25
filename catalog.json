@@ -920,6 +920,38 @@
       "description": "A 12-stage practical GTM engineering syllabus with a concrete build project for each stage: CRM-billing identity resolution, live buying-signal routers, 3-step enrichment waterfalls, agentic research outbound, speed-to-lead routing, product-led usage alerts, GEO/AEO audits, and MCP sales copilots.",
       "category": "gtm",
       "format": "Guide"
+    },
+    {
+      "id": "b2b-linkedin-gtm-system",
+      "title": "15-step B2B LinkedIn GTM and pipeline system",
+      "url": "https://x.com/paolo_scales/status/2135457409355370622",
+      "description": "A 15-step B2B LinkedIn GTM playbook covering competitor topic research, a four-category content mix, turning sales call transcripts into posts, lead magnet delivery, ICP qualification of engagers, warm outbound, and multi-executive scaling.",
+      "category": "gtm",
+      "format": "Playbook"
+    },
+    {
+      "id": "sixteen-cold-email-outbound-playbooks",
+      "title": "16 cold email and GTM engineering playbooks to study",
+      "url": "https://x.com/sujanpatel/status/2133627536634474971",
+      "description": "A curated study list of 16 cold email, outbound, and GTM engineering operators covering contact list building, cold email scripts, offer breakdowns, Claude GTM workflows, open-source outbound systems, and web data pipelines.",
+      "category": "gtm",
+      "format": "Reference"
+    },
+    {
+      "id": "twenty-ai-agent-marketing-workflows",
+      "title": "20 marketing workflows to build with an AI agent",
+      "url": "https://x.com/riyagrowth/status/2136210556868595889",
+      "description": "Twenty concrete marketing workflows to automate with an AI agent, spanning competitor post teardowns, hook banks, reply radars, pricing page comparisons, customer language extraction from reviews and tickets, content repurposing, and weekly scoreboards.",
+      "category": "agents",
+      "format": "Reference"
+    },
+    {
+      "id": "ten-point-saas-prelaunch-seo-checklist",
+      "title": "10-point pre-launch SEO checklist for SaaS founders",
+      "url": "https://x.com/s_chiriac/status/2135808262838587825",
+      "description": "A concise 10-item pre-launch SEO checklist for SaaS products covering Search Console, sitemaps, per-feature and competitor-alternative pages, 20 free directories, G2 and AlternativeTo profiles, llms.txt, schema markup, and internal linking.",
+      "category": "search",
+      "format": "Checklist"
     }
   ]
 }
