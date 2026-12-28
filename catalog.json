@@ -952,6 +952,46 @@
       "description": "A concise 10-item pre-launch SEO checklist for SaaS products covering Search Console, sitemaps, per-feature and competitor-alternative pages, 20 free directories, G2 and AlternativeTo profiles, llms.txt, schema markup, and internal linking.",
       "category": "search",
       "format": "Checklist"
+    },
+    {
+      "id": "brex-five-outbound-plays",
+      "title": "Brex's five outbound plays and how to copy them with a small team",
+      "url": "https://x.com/RevIncChristian/status/2136087117042254125",
+      "description": "A teardown of the five outbound plays Brex ran, built on a reason-to-care rule where every buyer has a reason before the first email lands, starting with a champagne campaign of about 300 bottles that booked 225 demos, with notes on running each play with a small team.",
+      "category": "gtm",
+      "format": "Teardown"
+    },
+    {
+      "id": "content-to-dm-conversion-playbook",
+      "title": "Content-to-DM playbook for turning X and LinkedIn reach into calls",
+      "url": "https://x.com/theandreilucian/status/2137152846927737189",
+      "description": "An operator's playbook for fixing the gap between impressions and booked calls on X and LinkedIn, treating it as a conversion problem rather than a reach problem and building each step from the first line of a post to the third DM to convert buyers.",
+      "category": "gtm",
+      "format": "Playbook"
+    },
+    {
+      "id": "search-console-ai-traffic-with-claude",
+      "title": "Read Search Console AI answer clicks with Claude, plus 9 prompts",
+      "url": "https://x.com/biplobghatakk/status/2136750584887922696",
+      "description": "A guide to measuring clicks from Google's AI answers page by page with the Search Console generative AI report, three ways to hand that data to Claude without relying on Google's MCP, nine copy-paste prompts, and advice to fix one shown but never clicked page first.",
+      "category": "search",
+      "format": "Guide"
+    },
+    {
+      "id": "curl-check-spa-for-ai-crawlers",
+      "title": "Curl your React or Vite homepage to see what AI crawlers get",
+      "url": "https://x.com/biznissmon/status/2137126353061413167",
+      "description": "A quick check for single-page app founders: curl your own homepage, and if the raw HTML is only an empty root div, AI search crawlers that skip client-side JavaScript cannot read your pricing or product copy. Includes before and after output and a short fix checklist.",
+      "category": "search",
+      "format": "Tip"
+    },
+    {
+      "id": "corey-haines-marketing-skills-library",
+      "title": "Marketing Skills, a free MIT licensed agent skill library",
+      "url": "https://x.com/realjaymes/status/2137151522362273829",
+      "description": "An overview of Corey Haines's free Marketing Skills collection of markdown agent skills for conversion, copywriting, SEO, analytics, growth engineering and GTM work, how the skills connect, and the install options for Claude Code, Codex and other setups.",
+      "category": "agents",
+      "format": "Skill"
     }
   ]
 }
