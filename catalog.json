@@ -992,6 +992,30 @@
       "description": "An overview of Corey Haines's free Marketing Skills collection of markdown agent skills for conversion, copywriting, SEO, analytics, growth engineering and GTM work, how the skills connect, and the install options for Claude Code, Codex and other setups.",
       "category": "agents",
       "format": "Skill"
+    },
+    {
+      "id": "ctrlops-comparison-posts-seo-playbook",
+      "title": "How CtrlOps gets 350+ monthly users from comparison posts on Google",
+      "url": "https://x.com/ParthMakwanaPM/status/2137786858696536563",
+      "description": "A founder's SEO breakdown for a desktop app: start with middle-of-funnel searches like alternatives and versus posts, write honest comparisons against the tools customers used before, skip topics big sites already own, and expect a flat graph for months. Includes monthly click numbers.",
+      "category": "search",
+      "format": "Case study"
+    },
+    {
+      "id": "openany-first-1000-users-no-ads",
+      "title": "OpenAny's first 1,000 users with no ad spend by answering public posts",
+      "url": "https://x.com/weconomypistis/status/2137784179488342092",
+      "description": "A playbook for finding public posts where people already ask for what you built, replying one by one, and putting early revenue back into the product. Shares search phrases, reply examples, a price comparison against paid channels and a 30-minute daily routine. Uses a paid listening tool.",
+      "category": "gtm",
+      "format": "Playbook"
+    },
+    {
+      "id": "seo-basics-before-hiring-an-seo",
+      "title": "8 free SEO steps to do before you hire someone for SEO",
+      "url": "https://x.com/tanuj_xyz/status/2137560640621563958",
+      "description": "An SEO studio owner's ordered checklist for founders who have not done SEO yet, starting with Search Console setup and indexing checks, all with free tools and plain English definitions, so you learn which pages bring customers and can judge a hire later.",
+      "category": "search",
+      "format": "Guide"
     }
   ]
 }
