@@ -1016,6 +1016,30 @@
       "description": "An SEO studio owner's ordered checklist for founders who have not done SEO yet, starting with Search Console setup and indexing checks, all with free tools and plain English definitions, so you learn which pages bring customers and can judge a hire later.",
       "category": "search",
       "format": "Guide"
+    },
+    {
+      "id": "why-they-buy-sheet-from-sales-calls",
+      "title": "Build a \"why they buy\" sheet from sales calls and turn it into lead posts",
+      "url": "https://x.com/Jayyanginspires/status/2138377163099578731",
+      "description": "A method for pulling buyers' exact reasons, objections, pains and dream outcomes from transcribed sales calls into one sheet, then using it for hypothetical, case study and public pitch posts. Sort closed and lost calls first so hooks are not built from objections.",
+      "category": "gtm",
+      "format": "Playbook"
+    },
+    {
+      "id": "cody-schneider-marketing-engineer-agents-episode",
+      "title": "Cody Schneider on running marketing with coding agents and open-source skills",
+      "url": "https://x.com/codyschneider/status/2137951767849804121",
+      "description": "A podcast episode outline on marketing engineering with coding agents: installing open-source marketing skills, competitor ad research, a homemade lead and email finder table, tracking AI search citations, a self-built SEO tool, and turning a recurring job like Google Ads into a daily agent.",
+      "category": "agents",
+      "format": "Video"
+    },
+    {
+      "id": "openseo-self-hosted-seo-aeo-stack",
+      "title": "OpenSEO's self-hosted SEO and AEO stack: app, MCP server and skills",
+      "url": "https://x.com/openseo/status/2138450237995814993",
+      "description": "A rundown of OpenSEO's open-source stack: an app with keywords, rank tracking, audits and AI visibility, an MCP server with 102 SEO tools for coding agents, and two installable skill packs. Self-host on Cloudflare or Docker; raw SEO data is paid per use.",
+      "category": "search",
+      "format": "Reference"
     }
   ]
 }
