@@ -1040,6 +1040,46 @@
       "description": "A rundown of OpenSEO's open-source stack: an app with keywords, rank tracking, audits and AI visibility, an MCP server with 102 SEO tools for coding agents, and two installable skill packs. Self-host on Cloudflare or Docker; raw SEO data is paid per use.",
       "category": "search",
       "format": "Reference"
+    },
+    {
+      "id": "cody-schneider-job-post-outbound-skill",
+      "title": "Cody Schneider's job-post outbound routine for Claude Code",
+      "url": "https://x.com/codyschneider/status/2138651445947707654",
+      "description": "A daily outbound routine that reads new job posts as pain signals: have Claude note the pain, tools and hiring manager, find that person's email, and open with a line about the pain. Links a free skill file.",
+      "category": "agents",
+      "format": "Skill"
+    },
+    {
+      "id": "nicholas-dulait-competitor-page-gap-prompt",
+      "title": "Competitor page gap prompt for Google and AI search",
+      "url": "https://x.com/NicholasDulait/status/2138303315771347109",
+      "description": "A copy-paste prompt that compares your money page against the top 3 ranking competitor pages, lists concrete intent, feature and proof gaps ranked by buyer impact, and returns one upgrade pass: title tag, answer-first opening, facts and internal link anchors.",
+      "category": "search",
+      "format": "Prompt"
+    },
+    {
+      "id": "goutham-jay-first-100-users-by-source",
+      "title": "First 100 users plan from signup source conversion data",
+      "url": "https://x.com/gouthamjay8/status/2138314189294952943",
+      "description": "A solo founder asks every signup where they found the product and shares paid conversion by source, then lays out a five-step plan: Reddit and Product Hunt first, referrals from early users, in-product links, one page per customer problem, and work-email signups.",
+      "category": "gtm",
+      "format": "Playbook"
+    },
+    {
+      "id": "cold-email-chris-closing-cold-leads-process",
+      "title": "Closing cold email leads: the process around the sales call",
+      "url": "https://x.com/coldemailchris/status/2138620940741447735",
+      "description": "A checklist for closing cold leads: SPICED discovery questions, booking with two exact times, reminders at 24, 4 and 2 hours plus a phone confirm, keeping price out of email, and a follow-up cadence that alternates value and nudges.",
+      "category": "gtm",
+      "format": "Checklist"
+    },
+    {
+      "id": "outbound-and-linkedin-content-loop",
+      "title": "Making outbound and LinkedIn content feed each other",
+      "url": "https://x.com/Yourgtmguy/status/2137945489123455366",
+      "description": "A short framework for one B2B GTM motion across two channels: turn cold email objections and sales questions into posts and guides, reuse winning content angles in outbound, and use content engagement to spot ICP accounts.",
+      "category": "gtm",
+      "format": "Framework"
     }
   ]
 }
